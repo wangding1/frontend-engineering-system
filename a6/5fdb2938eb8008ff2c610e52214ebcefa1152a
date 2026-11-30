@@ -1,0 +1,24 @@
+apps/web/src/app/App.tsx
+  h_7a0d76c76be547 1-5
+apps/web/src/main.tsx
+  h_7a0d76c76be547 1-4,6
+apps/web/src/pages/home/HomePage.tsx
+  h_7a0d76c76be547 1-10
+apps/web/src/pages/home/index.ts
+  h_7a0d76c76be547 1
+apps/web/src/shared/ui/PageTitle.tsx
+  h_7a0d76c76be547 1-13
+apps/web/src/shared/ui/index.ts
+  h_7a0d76c76be547 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a65fdb2938eb8008ff2c610e52214ebcefa1152a",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
