@@ -13,12 +13,13 @@
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3"
   },
   "devDependencies": {
-    "@frontend-engineering-system/ts-config": "workspace:*",
-    "@frontend-engineering-system/eslint-config": "workspace:*",
     "@eslint/js": "^10.0.1",
+    "@frontend-engineering-system/eslint-config": "workspace:*",
+    "@frontend-engineering-system/ts-config": "workspace:*",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
