@@ -1,0 +1,33 @@
+apps/web/src/pages/settings/index.ts
+  h_7a0d76c76be547 1
+apps/web/src/pages/not-found/index.ts
+  h_7a0d76c76be547 1
+apps/web/src/app/router/RequireAuth.tsx
+  h_7a0d76c76be547 1-13
+apps/web/src/app/App.tsx
+  h_7a0d76c76be547 1,3,6
+  h_7a0d76c76be547 2
+apps/web/src/pages/not-found/NotFoundPage.tsx
+  h_7a0d76c76be547 1-13
+apps/web/src/pages/settings/SettingsPage.tsx
+  h_7a0d76c76be547 1-24
+apps/web/src/app/layouts/MainLayout.tsx
+  h_7a0d76c76be547 1-16
+apps/web/src/app/router/router.tsx
+  h_7a0d76c76be547 1-36
+apps/web/package.json
+  h_7a0d76c76be547 16-17,21-22
+pnpm-lock.yaml
+  h_7a0d76c76be547 35-37,374-376,670-672,1119-1134,1669-1670,1931-1932,2314-2323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9ce0bacc55f3b7da50408e99eaeb8187e4afcf72",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
