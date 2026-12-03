@@ -1,0 +1,33 @@
+apps/web/.env.development
+  h_7a0d76c76be547 1-4
+apps/web/.env.production
+  h_7a0d76c76be547 1-4
+package.json
+  h_7a0d76c76be547 14
+apps/web/.env.example
+  h_7a0d76c76be547 1-4
+apps/web/src/shared/config/index.ts
+  h_7a0d76c76be547 1
+apps/web/src/pages/home/HomePage.tsx
+  h_7a0d76c76be547 1,10-16
+  h_7a0d76c76be547 9
+apps/web/package.json
+  h_7a0d76c76be547 9
+apps/web/src/shared/config/env.ts
+  h_7a0d76c76be547 1-25
+apps/web/.env.staging
+  h_7a0d76c76be547 1-4
+apps/web/src/vite-env.d.ts
+  h_7a0d76c76be547 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0affced4e5161bb89170a30a16014875213d8796",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
