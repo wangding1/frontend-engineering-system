@@ -1,0 +1,61 @@
+apps/web/src/index.css
+  s_8abc8e3b735b37::t_632f0ce2e2f5cf 2
+packages/ui/tsconfig.json
+  s_8abc8e3b735b37::t_4c5c65b0d8d7d2 1-4
+packages/ui/src/Badge.tsx
+  s_8abc8e3b735b37::t_1125aff76721d9 30
+apps/web/src/pages/home/HomePage.tsx
+  s_8abc8e3b735b37::t_d99727ae5b8768 1
+packages/ui/package.json
+  s_8abc8e3b735b37::t_f442a628687219 1-24
+packages/ui/src/index.ts
+  s_8abc8e3b735b37::t_dd750dfbb3abe2 6
+apps/web/package.json
+  s_8abc8e3b735b37::t_5a1d10fcf64132 15
+  h_7a0d76c76be547 16
+packages/ui/src/PageTitle.tsx
+  s_8abc8e3b735b37::t_dbee6b34737d40 15
+README.md
+  s_8abc8e3b735b37::t_bb23475d9b6b11 3,5,7,9-13,15,17-18,20,22-27,32-34,36-50,53-151
+package.json
+  s_8abc8e3b735b37::t_934aeaf2847230 15-16
+apps/web/src/pages/not-found/NotFoundPage.tsx
+  s_8abc8e3b735b37::t_09592b76bb105c 2
+apps/web/src/pages/settings/SettingsPage.tsx
+  s_8abc8e3b735b37::t_5caa6cc184380e 4
+packages/ui/src/button-styles.ts
+  s_8abc8e3b735b37::t_47e94caef45810 35
+packages/ui/src/Card.tsx
+  s_8abc8e3b735b37::t_9252faefc0ce5a 32
+packages/ui/src/Button.tsx
+  s_8abc8e3b735b37::t_6b6adc24a093bd 3,20
+apps/web/src/pages/users/UserListPage.tsx
+  s_8abc8e3b735b37::t_f9a1f70d55956c 6
+apps/web/src/entities/user/ui/UserStatusBadge.tsx
+  s_8abc8e3b735b37::t_1d60ed949ac366 3
+packages/ui/eslint.config.js
+  s_8abc8e3b735b37::t_d9410aa5c1ae5a 1-3
+pnpm-lock.yaml
+  h_7a0d76c76be547 29-31,123-150
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0e9be1291fec35559bf49228f0db0b5d2be95a1d",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_8abc8e3b735b37": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "acbce3bb-1c56-4af2-a429-1a3886969bcd",
+        "model": "composer-2.5"
+      },
+      "human_author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
