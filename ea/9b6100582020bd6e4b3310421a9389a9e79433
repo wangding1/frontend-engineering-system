@@ -1,0 +1,55 @@
+apps/web/src/app/layouts/MainLayout.tsx
+  s_06285a357005c0::t_952c70aad4536d 13
+apps/web/src/app/providers/AppProviders.tsx
+  h_7a0d76c76be547 4-6,15-18
+  h_7a0d76c76be547 14
+apps/web/src/app/providers/useTheme.ts
+  h_7a0d76c76be547 1-38
+apps/web/src/pages/settings/SettingsPage.tsx
+  h_7a0d76c76be547 1-2,7-28,30-31,34-89,91,94-97,101
+  h_7a0d76c76be547 90,92-93,98
+apps/web/src/app/providers/theme-context.ts
+  h_7a0d76c76be547 1-91
+apps/web/src/app/providers/ThemeProvider.tsx
+  h_7a0d76c76be547 1-69
+apps/web/index.html
+  h_7a0d76c76be547 9-23
+apps/web/src/pages/home/HomePage.tsx
+  s_06285a357005c0::t_197aecc21fd619 7
+apps/web/src/index.css
+  h_7a0d76c76be547 12,35-68
+  h_7a0d76c76be547 69
+apps/web/src/pages/users/UserListPage.tsx
+  s_443d3d1abc2832::t_aa56061b3853b7 42-47
+  s_06285a357005c0::t_d7703c8f100d49 81
+  s_443d3d1abc2832::t_ca842787326f86 87-88,95-96,103-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ea9b6100582020bd6e4b3310421a9389a9e79433",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_06285a357005c0": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "d0065a0d-a58e-435b-82aa-d849d1774a7c",
+        "model": "composer-2.5"
+      },
+      "human_author": "ext.wangding15 <ext.wangding15@jd.com>"
+    },
+    "s_443d3d1abc2832": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "bfad6537-cd4f-40fd-b637-0ed5309f67ea",
+        "model": "composer-2.5"
+      },
+      "human_author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
