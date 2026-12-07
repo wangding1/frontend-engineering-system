@@ -6,6 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>web</title>
   </head>
+  <script>
+    ;(() => {
+      try {
+        const theme = localStorage.getItem("frontend-engineering-system:theme")
+
+        if (theme === "light" || theme === "dark" || theme === "brand") {
+          document.documentElement.dataset.theme = theme
+        } else {
+          document.documentElement.dataset.theme = "light"
+        }
+      } catch {
+        document.documentElement.dataset.theme = "light"
+      }
+    })()
+  </script>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
