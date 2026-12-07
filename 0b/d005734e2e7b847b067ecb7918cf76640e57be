@@ -1,0 +1,22 @@
+packages/utils/tsconfig.build.json
+  h_7a0d76c76be547 1-10
+packages/utils/package.json
+  h_7a0d76c76be547 3-6,8-21,23,25-31,36-39
+packages/utils/LICENSE
+  h_7a0d76c76be547 1-21
+packages/utils/README.md
+  h_7a0d76c76be547 1-17
+pnpm-lock.yaml
+  h_7a0d76c76be547 160,162-164,168-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0bd005734e2e7b847b067ecb7918cf76640e57be",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
