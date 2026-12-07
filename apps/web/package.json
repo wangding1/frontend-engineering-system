@@ -21,6 +21,7 @@
     "@eslint/js": "^10.0.1",
     "@frontend-engineering-system/eslint-config": "workspace:*",
     "@frontend-engineering-system/ts-config": "workspace:*",
+    "@frontend-engineering-system/utils": "workspace:*",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^24.19.2",
     "@types/react": "^19.3.0",
