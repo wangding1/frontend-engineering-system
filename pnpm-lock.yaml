@@ -26,10 +26,10 @@ importers:
 
   apps/web:
     dependencies:
-      '@frontend-engineering-system/ui':
+      '@fes-test/ui':
         specifier: workspace:*
         version: link:../../packages/ui
-      '@frontend-engineering-system/utils':
+      '@fes-test/utils':
         specifier: workspace:*
         version: link:../../packages/utils
       '@tanstack/react-query':
@@ -48,10 +48,10 @@ importers:
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.15.0(jiti@2.7.0))
-      '@frontend-engineering-system/eslint-config':
+      '@fes-test/eslint-config':
         specifier: workspace:*
         version: link:../../packages/eslint-config
-      '@frontend-engineering-system/ts-config':
+      '@fes-test/ts-config':
         specifier: workspace:*
         version: link:../../packages/ts-config
       '@tailwindcss/vite':
@@ -129,10 +129,10 @@ importers:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
     devDependencies:
-      '@frontend-engineering-system/eslint-config':
+      '@fes-test/eslint-config':
         specifier: workspace:*
         version: link:../eslint-config
-      '@frontend-engineering-system/ts-config':
+      '@fes-test/ts-config':
         specifier: workspace:*
         version: link:../ts-config
       '@types/react':
@@ -150,10 +150,10 @@ importers:
 
   packages/utils:
     devDependencies:
-      '@frontend-engineering-system/eslint-config':
+      '@fes-test/eslint-config':
         specifier: workspace:*
         version: link:../eslint-config
-      '@frontend-engineering-system/ts-config':
+      '@fes-test/ts-config':
         specifier: workspace:*
         version: link:../ts-config
       eslint:

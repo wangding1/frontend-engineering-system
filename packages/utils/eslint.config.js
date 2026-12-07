@@ -1,3 +1,3 @@
-import baseConfig from "@frontend-engineering-system/eslint-config/base"
+import baseConfig from "@fes-test/eslint-config/base"
 
 export default baseConfig

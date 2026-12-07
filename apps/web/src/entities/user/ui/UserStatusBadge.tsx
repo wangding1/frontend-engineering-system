@@ -1,6 +1,6 @@
 import type { UserStatus } from "../model"
 
-import { Badge } from "@frontend-engineering-system/ui"
+import { Badge } from "@fes-test/ui"
 
 type UserStatusBadgeProps = {
   status: UserStatus

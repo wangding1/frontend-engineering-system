@@ -1,5 +1,5 @@
 import { Link } from "react-router"
-import { PageTitle } from "@frontend-engineering-system/ui"
+import { PageTitle } from "@fes-test/ui"
 
 export function NotFoundPage() {
   return (

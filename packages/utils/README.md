@@ -1,17 +1,17 @@
-# @frontend-engineering-system/utils
+# @fes-test/utils
 
-Shared utility functions for frontend-engineering-system.
+Shared utility functions for fes-test.
 
 ## Installation
 
 ```bash
-pnpm add @frontend-engineering-system/utils
+pnpm add @fes-test/utils
 ```
 
 ## Usage
 
 ```ts
-import { readBoolean } from "@frontend-engineering-system/utils"
+import { readBoolean } from "@fes-test/utils"
 
 readBoolean("true")
 ```

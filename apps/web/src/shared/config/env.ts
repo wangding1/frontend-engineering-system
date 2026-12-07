@@ -1,4 +1,4 @@
-import { readBoolean } from "@frontend-engineering-system/utils"
+import { readBoolean } from "@fes-test/utils"
 type AppEnv = "development" | "staging" | "production"
 
 type EnvConfig = {
