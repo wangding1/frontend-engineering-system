@@ -1,6 +1,6 @@
 {
   "name": "@fes-test/utils",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Shared utility functions for fes-test.",
   "license": "MIT",
   "private": false,
