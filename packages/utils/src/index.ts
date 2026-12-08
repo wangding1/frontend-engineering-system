@@ -1,1 +1,5 @@
+export { sleep } from "./async.js"
 export { readBoolean } from "./boolean.js"
+export { clamp } from "./number.js"
+export { capitalize } from "./string.js"
+export { isDefined } from "./type-guard.js"
