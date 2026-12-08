@@ -1,0 +1,19 @@
+packages/utils/README.md
+  s_629735d241a6bf::t_e9db1232fa8f07 3,5,9-10,13,16-35,37-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "675d6dedd074e4f297cdefc3ee93168d51d34ded",
+  "prompts": {},
+  "sessions": {
+    "s_629735d241a6bf": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8e6d80e2-6488-4cc8-93eb-f64c1b9546dc",
+        "model": "composer-2.5"
+      },
+      "human_author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
