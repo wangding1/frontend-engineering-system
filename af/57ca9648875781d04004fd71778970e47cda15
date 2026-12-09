@@ -1,0 +1,49 @@
+packages/ui/tsconfig.json
+  s_cbd8c3ed25f866::t_8b5f21830c1bab 3
+packages/ui/src/styles.css
+  s_cbd8c3ed25f866::t_6c63b7a038c1ff 1-42
+packages/ui/src/Badge.stories.tsx
+  s_cbd8c3ed25f866::t_20349beaec0b13 1-51
+packages/ui/.storybook/preview.tsx
+  s_cbd8c3ed25f866::t_449d7d7f113338 1-16
+packages/ui/src/css.d.ts
+  s_cbd8c3ed25f866::t_72030a8634bf7f 1
+packages/ui/package.json
+  s_cbd8c3ed25f866::t_673e21f853b452 10-12,21-22,26-29
+pnpm-workspace.yaml
+  s_cbd8c3ed25f866::t_7cb2261705549f 5
+  s_cbd8c3ed25f866::t_fe639adb70df00 3-4
+packages/ui/src/PageTitle.stories.tsx
+  s_cbd8c3ed25f866::t_91ef2f610731d9 1-24
+.gitignore
+  h_7a0d76c76be547 10-11
+packages/ui/.storybook/main.ts
+  s_cbd8c3ed25f866::t_759bde281ea689 1-14
+packages/ui/src/Button.stories.tsx
+  s_cbd8c3ed25f866::t_bcf6e9273c4d2d 1-47
+packages/ui/src/Card.stories.tsx
+  s_cbd8c3ed25f866::t_e7c01ee7b3f498 1-30
+pnpm-lock.yaml
+  s_cbd8c3ed25f866::t_4459fe5975b819 62,74,98,134-139,149-160,415-417,421-423,427-429,433-588,695-819,823-925,1045-1098,1444-1448,1821-1827,1957-1968,2479-2484,2491-2495,2501-2505,2511-2588,2683-2689,2697-2755,2758-2818,2883-2916,2978,2983,3112,3115,3240-3268,3594-3639,3748-3760,3828,3837
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "af57ca9648875781d04004fd71778970e47cda15",
+  "prompts": {},
+  "humans": {
+    "h_7a0d76c76be547": {
+      "author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  },
+  "sessions": {
+    "s_cbd8c3ed25f866": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "2d1ab392-b8b1-4525-b1bd-401cf59b5c40",
+        "model": "composer-2.5"
+      },
+      "human_author": "ext.wangding15 <ext.wangding15@jd.com>"
+    }
+  }
+}
