@@ -7,7 +7,9 @@
   "types": "./src/index.ts",
   "scripts": {
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   },
   "peerDependencies": {
     "react": "^19.3.1",
@@ -16,9 +18,15 @@
   "devDependencies": {
     "@fes-test/eslint-config": "workspace:*",
     "@fes-test/ts-config": "workspace:*",
+    "@storybook/react-vite": "^11.0.2",
+    "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "eslint": "^10.14.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.2",
+    "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3"
   }
 }
